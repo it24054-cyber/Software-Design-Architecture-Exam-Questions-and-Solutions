@@ -4,7 +4,7 @@
 
 ### Developing Questions · Complete Solution Set
 
-![Subject](https://img.shields.io/badge/Subject-Software%20Design-blue?style=for-the-badge)
+![Course Title](https://img.shields.io/badge/Course%20Title-Software%20Engineering%20and%20Project%20Management-blue?style=for-the-badge)
 ![Marks](https://img.shields.io/badge/Total%20Marks-40-success?style=for-the-badge)
 ![Questions](https://img.shields.io/badge/Questions-8-orange?style=for-the-badge)
 ![Dept](https://img.shields.io/badge/Dept.-ICT%2C%20MBSTU-purple?style=for-the-badge)
